@@ -35,7 +35,6 @@ find_package (KF6 ${KF6_MIN_VERSION} REQUIRED COMPONENTS
     Config
     Crash
     DBusAddons
-    GuiAddons
     I18n
     JobWidgets
     KIO

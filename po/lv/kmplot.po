@@ -8,13 +8,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Einars Sprugis <einars8@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kmplot\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:53+0000\n"
-"PO-Revision-Date: 2025-03-03 16:39+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -69,7 +70,7 @@ msgstr "Vērtība:"
 #: constantseditor.ui:64
 #, kde-format
 msgid "Constant:"
-msgstr "Konstantes:"
+msgstr "Konstante:"
 
 #. i18n: ectx: property (toolTip), widget (EquationEdit, valueEdit)
 #: constantseditor.ui:74
@@ -167,7 +168,7 @@ msgstr "Minimālajai intervāla vērtībai jābūt mazākai par tā maksimālo v
 #: editcoords.ui:20
 #, kde-format
 msgid "Horizontal axis Range"
-msgstr "Horizontālās ass apgabals"
+msgstr "Horizontālās ass diapazons"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel4_2)
 #. i18n: ectx: property (text), widget (QLabel, textLabel4_3)
@@ -217,7 +218,7 @@ msgstr "Min.:"
 #: editcoords.ui:81
 #, kde-format
 msgid "Vertical axis Range"
-msgstr "Vertikālās ass apgabals"
+msgstr "Vertikālās ass diapazons"
 
 #. i18n: ectx: property (title), widget (QGroupBox, kcfg_XScalingMode)
 #: editcoords.ui:142
@@ -272,19 +273,19 @@ msgstr "Izteiksme:"
 #: equationeditorwidget.ui:54
 #, kde-format
 msgid "Edit Constants..."
-msgstr "Mainīt konstanti..."
+msgstr "Rediģēt konstantes..."
 
 #. i18n: ectx: property (text), item, widget (QComboBox, constantList)
 #: equationeditorwidget.ui:75
 #, kde-format
 msgid "Insert constant..."
-msgstr "Pievienot jaunu konstanti..."
+msgstr "Ievietot konstanti..."
 
 #. i18n: ectx: property (text), item, widget (QComboBox, functionList)
 #: equationeditorwidget.ui:84
 #, kde-format
 msgid "Insert function..."
-msgstr "Pārvietot funkciju..."
+msgstr "Ievietot funkciju..."
 
 #. i18n: ectx: property (text), widget (QToolButton, toolButton_3)
 #: equationeditorwidget.ui:129
@@ -469,13 +470,13 @@ msgstr "Funkcijas"
 #: functioneditorwidget.ui:50
 #, kde-format
 msgid "delete the selected function"
-msgstr "dzēst iezīmēto funkciju"
+msgstr "dzēst atlasīto funkciju"
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, deleteButton)
 #: functioneditorwidget.ui:53
 #, kde-format
 msgid "Click here to delete the selected function from the list."
-msgstr "Spiediet šeit, lai izdzēstu izvēlēto funkciju no saraksta."
+msgstr "Spiediet šeit, lai dzēstu atlasīto funkciju no saraksta."
 
 #. i18n: ectx: property (text), widget (QPushButton, createNewPlot)
 #: functioneditorwidget.ui:76
@@ -500,7 +501,7 @@ msgstr "Pielāgots grafika intervāls"
 #: functioneditorwidget.ui:129
 #, kde-format
 msgid "Customize the maximum plot range"
-msgstr "Pielāgot grafika minimuma apgabalu"
+msgstr "Pielāgot grafika maksimuma diapazonu"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, cartesianCustomMax)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, cartesianCustomMin)
@@ -513,7 +514,7 @@ msgstr "Spiediet šo pogu un ierakstiet grafika apgabala robežas zemāk."
 #: functioneditorwidget.ui:142
 #, kde-format
 msgid "Customize the minimum plot range"
-msgstr "Pielāgot grafika minimuma apgabalu"
+msgstr "Pielāgot grafika minimuma diapazonu"
 
 #. i18n: ectx: property (toolTip), widget (EquationEdit, cartesianMin)
 #: functioneditorwidget.ui:158
@@ -599,7 +600,7 @@ msgstr "Parādīt pirmās kārtas atvasinājumu"
 #, kde-format
 msgid "If this box is checked, the first derivative will be plotted, too."
 msgstr ""
-"Ja šis lodziņš ir ieķeksēts, tiks attēlots arī pirmās kārtas atvasinājuma "
+"Ja šī rūtiņa ir atzīmēta, tiks attēlots arī pirmās kārtas atvasinājuma "
 "grafiks."
 
 #. i18n: ectx: property (text), widget (QCheckBox, showDerivative1)
@@ -649,7 +650,7 @@ msgstr "Parādīt integrāli"
 #: functioneditorwidget.ui:270
 #, kde-format
 msgid "If this box is checked, the integral will be plotted, too."
-msgstr "Ja šis lodziņš ir ieķeksēts, tiks attēlots arī integrāļa grafiks."
+msgstr "Ja šī rūtiņa ir atzīmēta, tiks attēlots arī integrāļa grafiks."
 
 #. i18n: ectx: property (toolTip), widget (QGroupBox, groupBox_6)
 #: functioneditorwidget.ui:283
@@ -843,7 +844,7 @@ msgid ""
 "will set a default name. You can change it later."
 msgstr ""
 "Ierakstiet funkcijas nosaukumu.\n"
-"Funkcijas nosaukumam jābūt unikālam. Ja atstājiet šo lauku tukšu, „KmPlot“ "
+"Funkcijas nosaukumam jābūt unikālam. Ja atstāsiet šo lauku tukšu, „KmPlot“ "
 "piešķirs noklusējuma nosaukumu. Varat to vēlāk mainīt."
 
 #. i18n: ectx: property (text), widget (KLineEdit, implicitName)
@@ -856,7 +857,7 @@ msgstr "f(x,y)"
 #: functioneditorwidget.ui:690
 #, kde-format
 msgid "Name:"
-msgstr "Vārds:"
+msgstr "Nosaukums:"
 
 #. i18n: ectx: property (whatsThis), widget (EquationEdit, implicitEquation)
 #: functioneditorwidget.ui:704
@@ -987,18 +988,18 @@ msgstr ""
 #: kgradientdialog.cpp:339
 #, kde-format
 msgid "(Double-click on the gradient to add a stop)"
-msgstr "(Dubultklikšķis uz gradientu, lai pievienotu pieturu)"
+msgstr "(Dubultklikšķiniet uz krāsu pārejas, lai pievienotu pieturpunktu)"
 
 #: kgradientdialog.cpp:340
 #, kde-format
 msgid "Remove stop"
-msgstr "Noņemt pieturu"
+msgstr "Noņemt pieturpunktu"
 
 #: kgradientdialog.cpp:364
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose a Gradient"
-msgstr "Izvēlieties gradientu"
+msgstr "Izvēlieties krāsu pāreju"
 
 #: kmplot.cpp:71
 #, kde-format
@@ -1025,7 +1026,7 @@ msgstr "Ass līnijas platums"
 #: kmplot.kcfg:13
 #, kde-format
 msgid "Enter the width of the axis lines."
-msgstr "Ievadiet asu līnijas platumu."
+msgstr "Ievadiet asu līniju platumu."
 
 #. i18n: ectx: label, entry (ShowLabel), group (Coordinate System)
 #: kmplot.kcfg:17
@@ -1037,7 +1038,7 @@ msgstr "Atzīmēts, ja marķējumi ir redzami"
 #: kmplot.kcfg:18
 #, kde-format
 msgid "Check this box if the labels at the tics should be shown."
-msgstr "Atzīmē šo izvēles rūtiņu, ja atzīmju marķējumiem jābūt redzamiem."
+msgstr "Atzīmējiet šo rūtiņu, ja jārāda iedaļu etiķetes."
 
 #. i18n: ectx: label, entry (ShowAxes), group (Coordinate System)
 #: kmplot.kcfg:22
@@ -1049,7 +1050,7 @@ msgstr "Atzīmēts, ja asis ir redzamas"
 #: kmplot.kcfg:23
 #, kde-format
 msgid "Check this box if axes should be shown."
-msgstr "Atzīmē šo izvēles rūtiņu, ja asīm jābūt būt redzamām."
+msgstr "Atzīmējiet šo rūtiņu, ja jārāda asis."
 
 #. i18n: ectx: label, entry (ShowArrows), group (Coordinate System)
 #: kmplot.kcfg:27
@@ -1061,7 +1062,7 @@ msgstr "Atzīmēts, ja bultiņas ir redzamas"
 #: kmplot.kcfg:28
 #, kde-format
 msgid "Check this box if axes should have arrows."
-msgstr "Atzīmē šo izvēles rūtiņu, ja asīm jābeidzas ar bultiņām."
+msgstr "Atzīmējiet šo rūtiņu, ja asīm jābeidzas ar bultiņām."
 
 #. i18n: ectx: label, entry (GridLineWidth), group (Coordinate System)
 #: kmplot.kcfg:32
@@ -1164,32 +1165,32 @@ msgstr "Ievadiet grafika lauka augšējo robežu."
 #: kmplot.kcfg:72
 #, kde-format
 msgid "Label to Horizontal Axis"
-msgstr "Etiķete uz horizontālajām asīm"
+msgstr "Horizontālās ass etiķete"
 
 #. i18n: ectx: whatsthis, entry (LabelHorizontalAxis), group (Coordinate System)
 #: kmplot.kcfg:73
 #, kde-format
 msgid "Label to Horizontal Axis."
-msgstr "Etiķete uz horizontālajām asīm."
+msgstr "Horizontālās ass etiķete."
 
 #. i18n: ectx: label, entry (LabelVerticalAxis), group (Coordinate System)
 #: kmplot.kcfg:77
 #, kde-format
 msgid "Label to Vertical Axis"
-msgstr "Etiķete uz vertikālajām asīm"
+msgstr "Vertikālās ass etiķete"
 
 #. i18n: ectx: whatsthis, entry (LabelVerticalAxis), group (Coordinate System)
 #: kmplot.kcfg:78
 #, kde-format
 msgid "Label to Vertical Axis."
-msgstr "Etiķete uz vertikālajām asīm."
+msgstr "Vertikālās ass etiķete."
 
 #. i18n: ectx: label, entry (XScalingMode), group (Scaling)
 #. i18n: ectx: label, entry (YScalingMode), group (Scaling)
 #: kmplot.kcfg:85 kmplot.kcfg:90
 #, kde-format
 msgid "Whether to use automatic or custom scaling."
-msgstr "Lietot automātisko vai pielāgoto mērogošanu."
+msgstr "Vai lietot automātisko vai pielāgoto mērogošanu."
 
 #. i18n: ectx: whatsthis, entry (XScalingMode), group (Scaling)
 #. i18n: ectx: whatsthis, entry (YScalingMode), group (Scaling)
@@ -1232,7 +1233,7 @@ msgstr "Asu etiķešu fonts"
 #: kmplot.kcfg:109
 #, kde-format
 msgid "Choose a font for the axis labels."
-msgstr "Izvēlieties fonta asu etiķetēm."
+msgstr "Izvēlieties fontu asu etiķetēm."
 
 #. i18n: ectx: label, entry (HeaderTableFont), group (Fonts)
 #: kmplot.kcfg:113
@@ -1412,7 +1413,7 @@ msgstr "Radiāni grādu vietā"
 #: kmplot.kcfg:190
 #, kde-format
 msgid "Check the box if you want to use radians"
-msgstr "Atzīmējiet šo izvēles lodziņu, ja vēlaties izmantot radiānus"
+msgstr "Atzīmējiet šo rūtiņu, ja vēlaties izmantot radiānus"
 
 #. i18n: ectx: label, entry (backgroundcolor), group (General)
 #: kmplot.kcfg:194
@@ -1430,31 +1431,31 @@ msgstr "Grafika fona krāsa"
 #: kmplot.kcfg:199
 #, kde-format
 msgid "Zoom-in step"
-msgstr "Pietuvināšanas solis"
+msgstr "Tuvināšanas solis"
 
 #. i18n: ectx: whatsthis, entry (zoomInStep), group (General)
 #: kmplot.kcfg:200
 #, kde-format
 msgid "The value the zoom-in tool should use"
-msgstr "Vērtība, ko vajadzētu izmantot pietuvināšanas rīkam"
+msgstr "Vērtība, ko izmantos tuvināšanas rīks"
 
 #. i18n: ectx: label, entry (zoomOutStep), group (General)
 #: kmplot.kcfg:204
 #, kde-format
 msgid "Zoom-out step"
-msgstr "Attālināšanas solis"
+msgstr "Tālināšanas solis"
 
 #. i18n: ectx: whatsthis, entry (zoomOutStep), group (General)
 #: kmplot.kcfg:205
 #, kde-format
 msgid "The value the zoom-out tool should use"
-msgstr "Vērtība, ko izmantos attālināšanas rīks"
+msgstr "Vērtība, ko izmantos tālināšanas rīks"
 
 #. i18n: ectx: label, entry (DetailedTracing), group (General)
 #: kmplot.kcfg:209
 #, kde-format
 msgid "Extra detail when tracing"
-msgstr "Papildu informācija trasējot"
+msgstr "Papildu informācija, izsekojot"
 
 #. i18n: ectx: whatsthis, entry (DetailedTracing), group (General)
 #: kmplot.kcfg:210
@@ -1463,7 +1464,7 @@ msgid ""
 "Whether to show extra detail such as the tangent and normal when tracing a "
 "plot."
 msgstr ""
-"Vai grafika trasēšanas laikā rādīt papildu informāciju, piemēram, tangentu "
+"Vai grafika izsekošanas laikā rādīt papildu informāciju, piemēram, tangentu "
 "un normāli."
 
 #. i18n: ectx: Menu (edit)
@@ -1525,7 +1526,7 @@ msgstr "Neizdevās atvērt „%1“"
 #: kmplotio.cpp:332
 #, kde-format
 msgid "%1 could not be loaded (%2 at line %3, column %4)"
-msgstr "Neizdevās ielādēt „%1“ (%2 %3 .rindā, %4. kolonā)"
+msgstr "Neizdevās ielādēt „%1“ (%2 %3. rindā, %4. kolonnā)"
 
 #: kmplotio.cpp:395
 #, kde-format
@@ -1585,7 +1586,7 @@ msgstr "Ignorēt informāciju"
 #: kparametereditor.cpp:259
 #, kde-format
 msgid "An error appeared when opening this file"
-msgstr "Gadījās kļūda, atverot šo datni"
+msgstr "Radās kļūda, atverot šo datni"
 
 #: kparametereditor.cpp:269
 #, kde-format
@@ -1609,7 +1610,7 @@ msgstr "Vai pārrakstīt datni?"
 #: kparametereditor.cpp:293 kparametereditor.cpp:300 kparametereditor.cpp:318
 #, kde-format
 msgid "An error appeared when saving this file"
-msgstr "Atrasta kļūda, saglabājot šo datni"
+msgstr "Radās kļūda, saglabājot šo datni"
 
 #: kprinterdlg.cpp:31
 #, kde-format
@@ -1620,7 +1621,7 @@ msgstr "„KmPlot“ opcijas"
 #: kprinterdlg.cpp:35
 #, kde-format
 msgid "Print header table"
-msgstr "Izdrukāt galvenes tabulu"
+msgstr "Drukāt galvenes tabulu"
 
 #: kprinterdlg.cpp:36
 #, kde-format
@@ -1700,7 +1701,7 @@ msgstr "KDE matemātisku funkciju attēlošanas rīks"
 #: main.cpp:39
 #, kde-format
 msgid "(c) 2000-2002, Klaus-Dieter Möller"
-msgstr "(c) 2000—2002, Klaus-Dieter Möller"
+msgstr "(c) 2000–2002, Klaus-Dieter Möller"
 
 #: main.cpp:43
 #, kde-format
@@ -1775,18 +1776,18 @@ msgstr "arguments"
 #: main.cpp:55
 #, kde-format
 msgid "URLs to open"
-msgstr "Atveramās URL"
+msgstr "Atveramie URL"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, SettingsPageGeneral)
 #: maindlg.cpp:187 settingspagegeneral.ui:14
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: maindlg.cpp:187
 #, kde-format
 msgid "General Settings"
-msgstr "Pamata iestatījumi"
+msgstr "Vispārīgie iestatījumi"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, SettingsPageDiagram)
 #: maindlg.cpp:188 settingspagediagram.ui:14
@@ -1842,12 +1843,12 @@ msgstr "&Tālināt"
 #: maindlg.cpp:262
 #, kde-format
 msgid "&Fit Widget to Trigonometric Functions"
-msgstr "Uzstādīt logdaļu uz trigonometriskajām &funkcijām"
+msgstr "Pielāgot logrīku trigonometriskajām &funkcijām"
 
 #: maindlg.cpp:266
 #, kde-format
 msgid "Reset View"
-msgstr "Atstatīt skatu"
+msgstr "Atiestatīt skatu"
 
 #: maindlg.cpp:271
 #, kde-format
@@ -1857,12 +1858,12 @@ msgstr "Rādīt slīdņus"
 #: maindlg.cpp:277
 #, kde-format
 msgid "Calculator"
-msgstr "Aprēķināt"
+msgstr "Kalkulators"
 
 #: maindlg.cpp:282
 #, kde-format
 msgid "Plot &Area..."
-msgstr "Zīmēšanas &apgabals..."
+msgstr "Laukums zem &grafika..."
 
 #: maindlg.cpp:286
 #, kde-format
@@ -1934,7 +1935,7 @@ msgstr "(%1, %2)"
 #: maindlg.cpp:379
 #, kde-format
 msgid "Copy Root Value"
-msgstr "Kopēt pamata vērtību"
+msgstr "Kopēt saknes vērtību"
 
 #: maindlg.cpp:460
 #, kde-format
@@ -1984,7 +1985,7 @@ msgstr "Eksportēt kā attēlu"
 #: maindlg.cpp:605
 #, kde-format
 msgid "Sorry, something went wrong while saving to image \"%1\""
-msgstr "Diemžēl kaut kas nogāja greizi, saglabājot attēlā „%1“"
+msgstr "Diemžēl, saglabājot attēlā „%1“, radās kļūda"
 
 #: maindlg.cpp:662
 #, kde-format
@@ -2016,8 +2017,8 @@ msgid ""
 "The function must have an additional variable as a parameter, e.g. f(x,k) "
 "would have k as its parameter"
 msgstr ""
-"Funkcijai jābūt papildu mainīgajam kā tās parametram, piemēram, f(x,k) „k“ "
-"būs tās parametrs"
+"Funkcijai jābūt papildu mainīgajam kā parametram, piemēram, funkcijai f(x,k) "
+"parametrs ir k"
 
 #. i18n: ectx: property (text), widget (QLabel, warningLabel)
 #: parameteranimator.ui:29
@@ -2193,7 +2194,7 @@ msgstr "Noņemt visu"
 msgid ""
 "The function %1 is depended upon by the following functions: %2. These must "
 "be removed in addition."
-msgstr "Funkciju %1 izmanto šādas funkcijas: %2. Arī tās arī ir jānoņem."
+msgstr "Funkciju %1 izmanto šādas funkcijas: %2. Arī tās ir jānoņem."
 
 #: parser.cpp:1091
 #, kde-format
@@ -2233,7 +2234,7 @@ msgstr "Neizdevās atrast funkciju"
 #: parser.cpp:1112
 #, kde-format
 msgid "The differential equation must be at least first-order"
-msgstr "Diferenciālvienādojumam jābūt vismaz pirmās pakāpes"
+msgstr "Diferenciālvienādojumam jābūt vismaz pirmās kārtas"
 
 #: parser.cpp:1115
 #, kde-format
@@ -2278,12 +2279,12 @@ msgstr "Svītrpunktu līnija"
 #: plotstylewidget.cpp:34
 #, kde-format
 msgid "Dash Dot Dot"
-msgstr "Svītra punkts punkts"
+msgstr "Svītras un divu punktu līnija"
 
 #: plotstylewidget.cpp:44
 #, kde-format
 msgid "Advanced..."
-msgstr "Paplašināti..."
+msgstr "Papildu..."
 
 #: plotstylewidget.cpp:48
 #, kde-format
@@ -2318,13 +2319,13 @@ msgstr "Rādīt ekstrēmus (minimuma/maksimuma punktus)"
 #: plotstylewidget.ui:53
 #, kde-format
 msgid "Show the tangent field:"
-msgstr "Rādīt tangensa lauku:"
+msgstr "Rādīt pieskaru lauku:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, useGradient)
 #: plotstylewidget.ui:67
 #, kde-format
 msgid "Use a gradient for parameters:"
-msgstr "Parametriem izmantot gradientu:"
+msgstr "Parametriem izmantot krāsu pāreju:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: plotstylewidget.ui:74
@@ -2359,7 +2360,7 @@ msgstr "Parametru redaktors"
 #: qparametereditor.ui:55
 #, kde-format
 msgid "delete selected constant"
-msgstr "izdzēst izvēlēto konstanti"
+msgstr "dzēst atlasīto konstanti"
 
 #. i18n: ectx: property (text), widget (QPushButton, moveUp)
 #: qparametereditor.ui:84
@@ -2470,7 +2471,7 @@ msgid ""
 "Specify the color of the axes. The change will appear as soon as you press "
 "the OK button."
 msgstr ""
-"Norādiet asu līniju krāsu. Izmaiņas parādīsies tiklīdz nospiedīsiet „Labi“ "
+"Norādiet asu līniju krāsu. Izmaiņas parādīsies, tiklīdz nospiedīsiet „Labi“ "
 "pogu."
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, kcfg_GridColor)
@@ -2486,19 +2487,19 @@ msgid ""
 "Specify the color of the grid. The change will appear as soon as you press "
 "the OK button."
 msgstr ""
-"Norādiet režģa krāsu. Izmaiņas parādīsies tiklīdz nospiedīsiet „Labi“ pogu."
+"Norādiet režģa krāsu. Izmaiņas parādīsies, tiklīdz nospiedīsiet „Labi“ pogu."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: settingspagecolor.ui:113
 #, kde-format
 msgid "&Default Function Colors"
-msgstr "No&klusētās funkciju krāsas"
+msgstr "No&klusējuma funkciju krāsas"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, kcfg_Color1)
 #: settingspagecolor.ui:133
 #, kde-format
 msgid "The default color for function number 2."
-msgstr "Noklusējuma krāsa 2. funkcijai"
+msgstr "Noklusējuma krāsa 2. funkcijai."
 
 #. i18n: ectx: property (whatsThis), widget (KColorButton, kcfg_Color1)
 #: settingspagecolor.ui:136
@@ -2555,7 +2556,7 @@ msgstr ""
 #: settingspagecolor.ui:172
 #, kde-format
 msgid "Function &1:"
-msgstr "Funkcija &1:"
+msgstr "&1. funkcija:"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, kcfg_Color2)
 #: settingspagecolor.ui:185
@@ -2803,7 +2804,7 @@ msgstr "Asu etiķetes"
 #: settingspagediagram.ui:81
 #, kde-format
 msgid "Label on horizontal axis."
-msgstr "Etiķetes uz horizontālajām asīm."
+msgstr "Horizontālās ass etiķete."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: settingspagediagram.ui:84
@@ -2821,7 +2822,7 @@ msgstr "X"
 #: settingspagediagram.ui:101
 #, kde-format
 msgid "Label on vertical axis."
-msgstr "Etiķetes uz vertikālajām asīm."
+msgstr "Vertikālās ass etiķete."
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: settingspagediagram.ui:104
@@ -2899,7 +2900,7 @@ msgstr "Rādīt asis"
 #: settingspagediagram.ui:284
 #, kde-format
 msgid "Visible arrows at the end of the axes."
-msgstr "Asu galos ir redzamas bultas."
+msgstr "Asu galos ir redzamas bultiņas."
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_ShowArrows)
 #: settingspagediagram.ui:287
@@ -2917,7 +2918,7 @@ msgstr "Rādīt bultiņas"
 #: settingspagefonts.ui:23
 #, kde-format
 msgid "Axes labels:"
-msgstr "Rādīt marķējumus:"
+msgstr "Asu etiķetes:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel10_3)
 #: settingspagefonts.ui:45
@@ -2950,8 +2951,8 @@ msgid ""
 "Check this button to use radian mode to measure angles. This is important "
 "for trigonometric functions only."
 msgstr ""
-"Atzīmē šo pogu, lai izmantotu radiānu režīmu leņķu mērīšanai. Tas ir svarīgi "
-"tikai trigonometriskajām funkcijām."
+"Atzīmējiet šo pogu, lai izmantotu radiānu režīmu leņķu mērīšanai. Tas ir "
+"svarīgi tikai trigonometriskajām funkcijām."
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButton1)
 #: settingspagegeneral.ui:38
@@ -2991,7 +2992,7 @@ msgstr "Tuvinājums"
 #: settingspagegeneral.ui:73
 #, kde-format
 msgid "Zoom in by:"
-msgstr "Pietuvināt par:"
+msgstr "Tuvināt par:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_2_2)
 #: settingspagegeneral.ui:86
@@ -3003,7 +3004,7 @@ msgstr "Tālināt par:"
 #: settingspagegeneral.ui:99
 #, kde-format
 msgid "The value the Zoom Out tool should use."
-msgstr "Vērtība, ko vajadzētu izmantot tālināšanas rīkam."
+msgstr "Vērtība, ko izmantos tālināšanas rīks."
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_zoomOutStep)
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_zoomInStep)
@@ -3016,13 +3017,13 @@ msgstr "%"
 #: settingspagegeneral.ui:118
 #, kde-format
 msgid "The value the Zoom In tool should use."
-msgstr "Vērtība, ko vajadzētu izmantot tuvināšanas rīkam."
+msgstr "Vērtība, ko izmantos tuvināšanas rīks."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_DetailedTracing)
 #: settingspagegeneral.ui:144
 #, kde-format
 msgid "Draw tangent and normal when tracing"
-msgstr "Trasējot zīmēt tangenti un normāli"
+msgstr "Izsekojot zīmēt tangenti un normāli"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, SliderWidget)
 #: sliderwidget.ui:13
@@ -3057,7 +3058,7 @@ msgstr "1E = "
 #: view.cpp:2131
 #, kde-format
 msgid "Plotting Range"
-msgstr "Zīmēšanas apgabals"
+msgstr "Zīmēšanas diapazons"
 
 #: view.cpp:2131
 #, kde-format

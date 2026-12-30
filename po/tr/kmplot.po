@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:53+0000\n"
-"PO-Revision-Date: 2026-12-05 20:54+0300\n"
+"PO-Revision-Date: 2026-12-29 23:43+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -24,12 +24,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Görkem ÇETİN, Zerrin Çakmakkaya, Emir SARI"
+msgstr "Görkem ÇETİN, Zerrin ÇAKMAKKAYA, Emir SARI"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -76,19 +76,19 @@ msgstr "Sabit:"
 #: constantseditor.ui:74
 #, kde-format
 msgid "Enter an expression that evaluates to a number"
-msgstr "Bir sayıyı belirten bir tanım girin"
+msgstr "Sonucu bir sayı olan bir ifade girin"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, cmdNew)
 #: constantseditor.ui:83 qparametereditor.ui:39
 #, kde-format
 msgid "Add a new constant"
-msgstr "Yeni bir sabit gir"
+msgstr "Yeni bir sabit ekle"
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, cmdNew)
 #: constantseditor.ui:86 qparametereditor.ui:42
 #, kde-format
 msgid "Click this button to add a new constant."
-msgstr "Yeni bir sabit girmek için bu düğmeye tıklayın."
+msgstr "Yeni bir sabit eklemek için bu düğmeye tıklayın."
 
 #. i18n: ectx: property (text), widget (QPushButton, cmdNew)
 #: constantseditor.ui:89 qparametereditor.ui:45
@@ -162,13 +162,13 @@ msgstr "Koordinat Sistemi"
 #: coordsconfigdialog.cpp:76 coordsconfigdialog.cpp:102
 #, kde-format
 msgid "The minimum range value must be lower than the maximum range value"
-msgstr "En düşük aralık değeri, en yüksek aralık değerinden az olmalı"
+msgstr "En düşük erim değeri, en yüksek erim değerinden az olmalı"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: editcoords.ui:20
 #, kde-format
 msgid "Horizontal axis Range"
-msgstr "Yatay eksen Aralığı"
+msgstr "Yatay eksen erimi"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel4_2)
 #. i18n: ectx: property (text), widget (QLabel, textLabel4_3)
@@ -190,7 +190,7 @@ msgstr "En yüksek:"
 #: editcoords.ui:45 editcoords.ui:55 editcoords.ui:93 editcoords.ui:129
 #, kde-format
 msgid "Custom boundary of the plot range"
-msgstr "Alan aralığı için özel sınır"
+msgstr "Alan erimi için özel sınır"
 
 #. i18n: ectx: property (whatsThis), widget (EquationEdit, kcfg_XMax)
 #. i18n: ectx: property (whatsThis), widget (EquationEdit, kcfg_XMin)
@@ -199,7 +199,7 @@ msgstr "Alan aralığı için özel sınır"
 #: editcoords.ui:48 editcoords.ui:58 editcoords.ui:96 editcoords.ui:132
 #, kde-format
 msgid "Enter a valid expression, for instance 2*pi or e/2."
-msgstr "Geçerli bir ifade girin, çrneğin 2*pi ya da e/2."
+msgstr "Geçerli bir ifade girin, örneğin 2*pi ya da e/2."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel4)
 #. i18n: ectx: property (text), widget (QLabel, textLabel4_4)
@@ -218,7 +218,7 @@ msgstr "En düşük:"
 #: editcoords.ui:81
 #, kde-format
 msgid "Vertical axis Range"
-msgstr "Dikey eksen Aralığı"
+msgstr "Dikey eksen erimi"
 
 #. i18n: ectx: property (title), widget (QGroupBox, kcfg_XScalingMode)
 #: editcoords.ui:142
@@ -267,7 +267,7 @@ msgstr "Denklem Düzenleyicisi"
 #: equationeditorwidget.ui:31
 #, kde-format
 msgid "Expression:"
-msgstr "Açıklama:"
+msgstr "İfade:"
 
 #. i18n: ectx: property (text), widget (QPushButton, constantsButton)
 #: equationeditorwidget.ui:54
@@ -279,13 +279,13 @@ msgstr "Sabitleri Düzenle…"
 #: equationeditorwidget.ui:75
 #, kde-format
 msgid "Insert constant..."
-msgstr "Sabit gir…"
+msgstr "Sabit ekle…"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, functionList)
 #: equationeditorwidget.ui:84
 #, kde-format
 msgid "Insert function..."
-msgstr "İşlev gir…"
+msgstr "İşlev ekle…"
 
 #. i18n: ectx: property (text), widget (QToolButton, toolButton_3)
 #: equationeditorwidget.ui:129
@@ -495,32 +495,32 @@ msgstr "İşlev"
 #: functioneditorwidget.ui:117
 #, kde-format
 msgid "Custom plot range"
-msgstr "Özel çizim aralığı"
+msgstr "Özel çizim erimi"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, cartesianCustomMax)
 #: functioneditorwidget.ui:129
 #, kde-format
 msgid "Customize the maximum plot range"
-msgstr "Azami çizim aralığını özelleştir"
+msgstr "En büyük çizim erimini özelleştir"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, cartesianCustomMax)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, cartesianCustomMin)
 #: functioneditorwidget.ui:132 functioneditorwidget.ui:145
 #, kde-format
 msgid "Check this button and enter the plot range boundaries below."
-msgstr "Bu düğmeyi kontrol edin ve çizim aralık sınırlarını aşağıya girin."
+msgstr "Bu düğmeyi işaretleyin ve çizim erimi sınırlarını aşağıya girin."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, cartesianCustomMin)
 #: functioneditorwidget.ui:142
 #, kde-format
 msgid "Customize the minimum plot range"
-msgstr "Asgari çizim aralığını özelleştir"
+msgstr "En küçük çizim erimini özelleştir"
 
 #. i18n: ectx: property (toolTip), widget (EquationEdit, cartesianMin)
 #: functioneditorwidget.ui:158
 #, kde-format
 msgid "lower boundary of the plot range"
-msgstr "Çizim aralığının alt sınırı"
+msgstr "Çizim eriminin alt sınırı"
 
 #. i18n: ectx: property (whatsThis), widget (EquationEdit, cartesianMin)
 #. i18n: ectx: property (whatsThis), widget (EquationEdit, parametricMin)
@@ -533,13 +533,13 @@ msgid ""
 "Enter the lower boundary of the plot range. Expressions like 2*pi are "
 "allowed, too."
 msgstr ""
-"Çizim aralığının alt sınırını girin. 2*pi gibi ifadelere de izin verilir."
+"Çizim eriminin alt sınırını girin. 2*pi gibi ifadelere de izin verilir."
 
 #. i18n: ectx: property (toolTip), widget (EquationEdit, cartesianMax)
 #: functioneditorwidget.ui:171
 #, kde-format
 msgid "upper boundary of the plot range"
-msgstr "Çizim aralığının üst sınırı"
+msgstr "Çizim eriminin üst sınırı"
 
 #. i18n: ectx: property (whatsThis), widget (EquationEdit, cartesianMax)
 #. i18n: ectx: property (whatsThis), widget (EquationEdit, parametricMax)
@@ -552,7 +552,7 @@ msgid ""
 "Enter the upper boundary of the plot range. Expressions like 2*pi are "
 "allowed, too."
 msgstr ""
-"Çizim aralığının üst sınırını girin. 2*pi gibi ifadelere de izin verilir."
+"Çizim eriminin üst sınırını girin. 2*pi gibi ifadelere de izin verilir."
 
 #. i18n: ectx: property (title), widget (ParametersWidget, cartesianParameters)
 #. i18n: ectx: property (title), widget (ParametersWidget, parametricParameters)
@@ -691,7 +691,7 @@ msgstr ""
 #: functioneditorwidget.ui:328
 #, kde-format
 msgid "enter the initial y-point, eg 2 or pi"
-msgstr "Başlangıç x noktasını girin, örneğin 2 y da pi"
+msgstr "Başlangıç y noktasını girin, örneğin 2 ya da pi"
 
 #. i18n: ectx: property (whatsThis), widget (EquationEdit, txtInitY)
 #: functioneditorwidget.ui:331
@@ -714,7 +714,7 @@ msgstr "Sayısal hesaplamayla gidilen çözümde kullanılan azami adım boyutu"
 #: functioneditorwidget.ui:347 functioneditorwidget.ui:768
 #, kde-format
 msgid "Precision"
-msgstr "Doğruluk"
+msgstr "Kesinlik"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #. i18n: ectx: property (text), widget (QLabel, label_7)
@@ -732,7 +732,7 @@ msgstr "Adım:"
 #: functioneditorwidget.ui:664
 #, kde-format
 msgid "Definition"
-msgstr "Açıklama"
+msgstr "Tanım"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabelX)
 #: functioneditorwidget.ui:424
@@ -784,7 +784,7 @@ msgstr ""
 #: functioneditorwidget.ui:474
 #, kde-format
 msgid "Plot range"
-msgstr "Çizim aralığı"
+msgstr "Çizim erimi"
 
 #. i18n: ectx: property (toolTip), widget (EquationEdit, parametricMin)
 #. i18n: ectx: property (toolTip), widget (EquationEdit, polarMin)
@@ -792,7 +792,7 @@ msgstr "Çizim aralığı"
 #: functioneditorwidget.ui:509 functioneditorwidget.ui:597 functiontools.ui:39
 #, kde-format
 msgid "Lower boundary of the plot range"
-msgstr "Çizim aralığı alt sınırı"
+msgstr "Çizim erimi alt sınırı"
 
 #. i18n: ectx: property (toolTip), widget (EquationEdit, parametricMax)
 #. i18n: ectx: property (toolTip), widget (EquationEdit, polarMax)
@@ -800,7 +800,7 @@ msgstr "Çizim aralığı alt sınırı"
 #: functioneditorwidget.ui:522 functioneditorwidget.ui:607 functiontools.ui:59
 #, kde-format
 msgid "Upper boundary of the plot range"
-msgstr "Çizim aralığı üst sınırı"
+msgstr "Çizim erimi üst sınırı"
 
 #. i18n: ectx: property (toolTip), widget (EquationEdit, polarEquation)
 #: functioneditorwidget.ui:571
@@ -822,7 +822,7 @@ msgstr ""
 #: functioneditorwidget.ui:585
 #, kde-format
 msgid "Plot Range"
-msgstr "Çizim Aralığı"
+msgstr "Çizim Erimi"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, implicitName)
 #: functioneditorwidget.ui:676
@@ -918,12 +918,12 @@ msgstr "Grafik Altında Alan"
 #: functiontools.cpp:180
 #, kde-format
 msgid "Minimum is at x = %1, %2(x) = %3"
-msgstr "x’te en az = %1, %2(x) = %3"
+msgstr "En düşük nokta: x = %1, %2(x) = %3"
 
 #: functiontools.cpp:194
 #, kde-format
 msgid "Maximum is at x = %1, %2(x) = %3"
-msgstr "x’te en fazla = %1, %2(x) = %3"
+msgstr "En yüksek nokta: x = %1, %2(x) = %3"
 
 #: functiontools.cpp:214
 #, kde-format
@@ -969,7 +969,7 @@ msgstr "Sabit Düzenleyicisi"
 #: kconstanteditor.cpp:116
 #, kde-format
 msgid "Check this to have the constant exported when saving."
-msgstr "Kaydederken, dışa aktarılan sabiti tutmak için kontrol et."
+msgstr "Kaydederken sabitin dışa aktarılması için bunu işaretleyin."
 
 #: kconstanteditor.cpp:119
 #, kde-format
@@ -1062,7 +1062,7 @@ msgstr "Eksenlerin okları olması gerekiyorsa işaretleyin."
 #: kmplot.kcfg:32
 #, kde-format
 msgid "Grid Line Width"
-msgstr "Izgara Çubuğu Çizgisi Genişliği"
+msgstr "Izgara çizgisi genişliği"
 
 #. i18n: ectx: whatsthis, entry (GridLineWidth), group (Coordinate System)
 #: kmplot.kcfg:33
@@ -1075,13 +1075,13 @@ msgstr "Izgara çizgilerinin genişliğini girin."
 #: kmplot.kcfg:37 settingspagediagram.ui:20
 #, kde-format
 msgid "Grid Style"
-msgstr "Kılavuz Biçimi"
+msgstr "Izgara Biçimi"
 
 #. i18n: ectx: whatsthis, entry (GridStyle), group (Coordinate System)
 #: kmplot.kcfg:38
 #, kde-format
 msgid "Choose a suitable grid style."
-msgstr "Uygun bir ızgara çizgisi tarzı seçin."
+msgstr "Uygun bir ızgara biçimi seçin."
 
 #. i18n: ectx: label, entry (TicLength), group (Coordinate System)
 #: kmplot.kcfg:42
@@ -1269,13 +1269,13 @@ msgstr "Eksen çizgileri için renk seçin."
 #: kmplot.kcfg:131
 #, kde-format
 msgid "Grid Color"
-msgstr "Izgara Çubuğu Rengi"
+msgstr "Izgara rengi"
 
 #. i18n: ectx: whatsthis, entry (GridColor), group (Colors)
 #: kmplot.kcfg:132
 #, kde-format
 msgid "Choose a color for the grid lines."
-msgstr "Izgara çubuğu çizgileri için renk seçin."
+msgstr "Izgara çizgileri için renk seçin."
 
 #. i18n: ectx: label, entry (Color0), group (Colors)
 #: kmplot.kcfg:136
@@ -1311,7 +1311,7 @@ msgstr "3. işlevin rengi"
 #: kmplot.kcfg:147
 #, kde-format
 msgid "Choose a color for function 3."
-msgstr "3. fonksyon için bir renk seçin."
+msgstr "3. işlev için bir renk seçin."
 
 #. i18n: ectx: label, entry (Color3), group (Colors)
 #: kmplot.kcfg:151
@@ -1425,31 +1425,31 @@ msgstr "Grafik arka plan rengi"
 #: kmplot.kcfg:199
 #, kde-format
 msgid "Zoom-in step"
-msgstr "Odaklanma adımı"
+msgstr "Yakınlaştırma adımı"
 
 #. i18n: ectx: whatsthis, entry (zoomInStep), group (General)
 #: kmplot.kcfg:200
 #, kde-format
 msgid "The value the zoom-in tool should use"
-msgstr "Odaklanma aracının kullanması gereken değer"
+msgstr "Yakınlaştırma aracının kullanması gereken değer"
 
 #. i18n: ectx: label, entry (zoomOutStep), group (General)
 #: kmplot.kcfg:204
 #, kde-format
 msgid "Zoom-out step"
-msgstr "Uzaklaşma adımı"
+msgstr "Uzaklaştırma adımı"
 
 #. i18n: ectx: whatsthis, entry (zoomOutStep), group (General)
 #: kmplot.kcfg:205
 #, kde-format
 msgid "The value the zoom-out tool should use"
-msgstr "Uzaklaşma aracının kullanması gereken değer"
+msgstr "Uzaklaştırma aracının kullanması gereken değer"
 
 #. i18n: ectx: label, entry (DetailedTracing), group (General)
 #: kmplot.kcfg:209
 #, kde-format
 msgid "Extra detail when tracing"
-msgstr "Kopyalama sırasında daha fazla detay"
+msgstr "İzleme sırasında ek ayrıntı"
 
 #. i18n: ectx: whatsthis, entry (DetailedTracing), group (General)
 #: kmplot.kcfg:210
@@ -1458,8 +1458,8 @@ msgid ""
 "Whether to show extra detail such as the tangent and normal when tracing a "
 "plot."
 msgstr ""
-"Çizim kopyalaması sırasında tanjant ve dikey gibi daha fazla detayın "
-"gösterilip gösterilmeyeceği."
+"Çizim izlemesi sırasında teğet ve normal gibi daha fazla detayın gösterilip "
+"gösterilmeyeceği."
 
 #. i18n: ectx: Menu (edit)
 #: kmplot_part.rc:14 kmplot_part_readonly.rc:9 maindlg.cpp:337
@@ -1570,7 +1570,7 @@ msgstr "Okunamayan diğer satırlar hakkında bilgilendirilmek ister misiniz?"
 #: kparametereditor.cpp:251
 #, kde-format
 msgid "Get Informed"
-msgstr "Bilgilendirilmiş"
+msgstr "Bilgilendir"
 
 #: kparametereditor.cpp:252
 #, kde-format
@@ -1599,7 +1599,7 @@ msgstr ""
 #: kparametereditor.cpp:277
 #, kde-format
 msgid "Overwrite File?"
-msgstr "Dosyanın Üzerine Yazılsın Mı?"
+msgstr "Dosyanın Üzerine Yaz?"
 
 #: kparametereditor.cpp:293 kparametereditor.cpp:300 kparametereditor.cpp:318
 #, kde-format
@@ -1650,7 +1650,7 @@ msgstr "Genişlik:"
 #: kprinterdlg.cpp:53
 #, kde-format
 msgid "Height:"
-msgstr "Yükseklik :"
+msgstr "Yükseklik:"
 
 #: kprinterdlg.cpp:122
 #, kde-format
@@ -1760,7 +1760,7 @@ msgstr "komut satırı seçenekleri, MIME türü"
 #: main.cpp:54
 #, kde-format
 msgid "Initial functions to plot"
-msgstr "Çizim için başlangıç işlevi"
+msgstr "Başlangıçta çizilecek işlevler"
 
 #: main.cpp:54
 #, kde-format
@@ -1827,17 +1827,17 @@ msgstr "&Sabitler…"
 #: maindlg.cpp:250
 #, kde-format
 msgid "Zoom &In"
-msgstr "&Odaklan"
+msgstr "&Yakınlaştır"
 
 #: maindlg.cpp:256
 #, kde-format
 msgid "Zoom &Out"
-msgstr "&Uzaklaş"
+msgstr "&Uzaklaştır"
 
 #: maindlg.cpp:262
 #, kde-format
 msgid "&Fit Widget to Trigonometric Functions"
-msgstr "Trigonometrik &İşlevlere Bileşen Uydur"
+msgstr "&Trigonometrik İşlevlere Sığdır"
 
 #: maindlg.cpp:266
 #, kde-format
@@ -1857,7 +1857,7 @@ msgstr "Hesap Makinesi"
 #: maindlg.cpp:282
 #, kde-format
 msgid "Plot &Area..."
-msgstr "&Çizim Alanı…"
+msgstr "&Alanı Çiz…"
 
 #: maindlg.cpp:286
 #, kde-format
@@ -1873,7 +1873,7 @@ msgstr "En &Küçüğü Bul…"
 #, kde-format
 msgctxt "@action:inmenu Help"
 msgid "Predefined &Math Functions"
-msgstr "Varsayılan &Matematik İşlevleri"
+msgstr "Önden Tanımlı &Matematik İşlevleri"
 
 #: maindlg.cpp:305
 #, kde-format
@@ -1888,7 +1888,7 @@ msgstr "Parametrik Çizim"
 #: maindlg.cpp:317
 #, kde-format
 msgid "Polar Plot"
-msgstr "Kutuplu Çizim"
+msgstr "Kutupsal Çizim"
 
 #: maindlg.cpp:323
 #, kde-format
@@ -2209,7 +2209,7 @@ msgstr "Yığın taşması"
 #: parser.cpp:1100
 #, kde-format
 msgid "Name of function is not free"
-msgstr "İşlevin adı boş değil"
+msgstr "İşlevin adı kullanımda"
 
 #: parser.cpp:1103
 #, kde-format
@@ -2229,7 +2229,7 @@ msgstr "İşlev bulunamadı"
 #: parser.cpp:1112
 #, kde-format
 msgid "The differential equation must be at least first-order"
-msgstr "Türevsel denklem en azından ilk girilen olmalıdır"
+msgstr "Türevsel denklem en az birinci dereceden olmalıdır"
 
 #: parser.cpp:1115
 #, kde-format
@@ -2254,7 +2254,7 @@ msgstr "İşlev, doğru sayıda argümana sahip değil"
 #: plotstylewidget.cpp:30
 #, kde-format
 msgid "Solid"
-msgstr "Mat"
+msgstr "Düz"
 
 #: plotstylewidget.cpp:31
 #, kde-format
@@ -2296,7 +2296,7 @@ msgstr "Çizim Görünüşü"
 #: plotstylewidget.ui:14
 #, kde-format
 msgid "Plot Style"
-msgstr "Plot Biçimi"
+msgstr "Çizim Biçimi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, showPlotName)
 #: plotstylewidget.ui:26
@@ -2308,13 +2308,13 @@ msgstr "Çizim ismini göster"
 #: plotstylewidget.ui:33
 #, kde-format
 msgid "Show extrema (minimum/maximum points)"
-msgstr "Ekstrem Göster (en düşük/en yüksek noktası)"
+msgstr "Uç noktaları göster (en düşük/en yüksek noktalar)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, showTangentField)
 #: plotstylewidget.ui:53
 #, kde-format
 msgid "Show the tangent field:"
-msgstr "Tanjant alanını göster:"
+msgstr "Teğet alanını göster:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, useGradient)
 #: plotstylewidget.ui:67
@@ -2429,7 +2429,7 @@ msgstr "Arka plan rengi:"
 #: settingspagecolor.ui:45
 #, kde-format
 msgid "Color for the plot area behind the grid."
-msgstr "Izgara çubuklarının arkaasındaki çizim alanının rengi."
+msgstr "Izgara çizgilerinin arkasındaki çizim alanının rengi."
 
 #. i18n: ectx: property (whatsThis), widget (KColorButton, kcfg_backgroundcolor)
 #: settingspagecolor.ui:48
@@ -2755,7 +2755,7 @@ msgstr "1&0. İşlev:"
 #: settingspagediagram.ui:32
 #, kde-format
 msgid "No Grid will be plotted."
-msgstr "Hiç Izgara Çizgisi çizlmeyecek."
+msgstr "Hiçbir Izgara Çizgisi çizilmeyecek."
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButton11)
 #: settingspagediagram.ui:35
@@ -2929,7 +2929,7 @@ msgstr "Eksenlerin etiketleri:"
 #: settingspagefonts.ui:45
 #, kde-format
 msgid "Diagram labels:"
-msgstr "Çizenek etiketleri:"
+msgstr "Diyagram etiketleri:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel10_4)
 #: settingspagefonts.ui:67
@@ -3009,7 +3009,7 @@ msgstr "Uzaklaştır:"
 #: settingspagegeneral.ui:99
 #, kde-format
 msgid "The value the Zoom Out tool should use."
-msgstr "Uzaklaşma aracının kullanması gereken değer."
+msgstr "Uzaklaştırma aracının kullanması gereken değer."
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_zoomOutStep)
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_zoomInStep)
@@ -3028,7 +3028,7 @@ msgstr "Yakınlaştırma aracının kullanması gereken değer."
 #: settingspagegeneral.ui:144
 #, kde-format
 msgid "Draw tangent and normal when tracing"
-msgstr "Kopyalama yaparken tanjant ve dikey çiz"
+msgstr "İzlerken teğet ve normali çiz"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, SliderWidget)
 #: sliderwidget.ui:13
@@ -3063,7 +3063,7 @@ msgstr "1E = "
 #: view.cpp:2131
 #, kde-format
 msgid "Plotting Range"
-msgstr "Çizim Aralığı"
+msgstr "Çizim Erimi"
 
 #: view.cpp:2131
 #, kde-format
